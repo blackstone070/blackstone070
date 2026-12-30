@@ -1,6 +1,7 @@
-# Devesh Joshi
-
-**Backend · Quant · Data** | Open to internships and full-time roles
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Devesh Joshi. Backend, quant, data. Open to internships and full-time roles.">
+</picture>
 
 I build backend systems, pricing and trading tools, and data pipelines. Most of my projects ask one question: do the numbers still add up when something breaks?
 
