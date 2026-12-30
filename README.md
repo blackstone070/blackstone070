@@ -25,6 +25,13 @@ ECE, NIT Patna · Previously research at VNIT · Nagpur, India
 - **Quant and data:** NumPy, SciPy, pandas, Streamlit, Power BI
 - **Hardware:** Verilog, SystemVerilog, OpenLane ([RISC-V processor, RTL to GDSII](https://github.com/blackstone070/single-cycle-RISCV-processor))
 
+## Coding profiles
+
+- **[LeetCode](https://leetcode.com/u/blackrock07/):** Knight, contest rating 1,784 (top 9.21%), 608 problems solved
+- **[Codeforces](https://codeforces.com/profile/deveshj070):** deveshj070
+
+<sub>LeetCode figures as of December 2026.</sub>
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/devesh-joshi-41b52b28a/) · [X](https://x.com/Blackrock070)
