@@ -13,6 +13,7 @@ ECE, NIT Patna · Previously research at VNIT · Nagpur, India
 |---|---|---|
 | **[payments-ledger](https://github.com/blackstone070/payments-ledger)** | Double-entry ledger for Stripe test payments. In a 20,000-event fault-injection run with duplicates and killed connections, nothing was lost or counted twice. [Live demo](https://payments-ledger-demo.onrender.com) | Go, PostgreSQL |
 | **[taskrelay](https://github.com/blackstone070/taskrelay)** | Distributed job scheduler. Workers share jobs through PostgreSQL row locks and recover each other's work after a crash. | Java, Spring Boot, PostgreSQL |
+| **[Short.ly](https://github.com/blackstone070/Shortly-url-shortener-microservices-)** | URL shortener with saved links, optional login and private visit statistics: city, network, source, device and time. [Live demo](https://shortly-wp5g.onrender.com) | C++, FastAPI, PostgreSQL, Redis, Docker |
 | **[HFT-Order-Book-Engine](https://github.com/blackstone070/HFT-Order-Book-Engine)** | Limit order book with price-time priority matching, pooled orders and a binary UDP trade feed. | C++, Python |
 | **[BSM_OPTION_PRICING_MODEL](https://github.com/blackstone070/BSM_OPTION_PRICING_MODEL)** | Black-Scholes pricer with Greeks, an implied volatility solver and a volatility surface on live option chains. | Python, SciPy, Streamlit |
 | **[vehicle-traffic-analytics](https://github.com/blackstone070/vehicle-traffic-analytics)** | Tracks vehicles in fixed-camera video, estimates their speed and counts traffic flow. | Python, YOLO, OpenCV |
