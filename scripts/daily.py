@@ -15,8 +15,8 @@ INDIA = timezone(timedelta(hours=5, minutes=30))
 COLUMNS = ["date", "nifty50", "nifty50_change_pct", "nifty50_volatility_20d_pct", "sp500", "sp500_change_pct",
            "leetcode_solved", "leetcode_rating"]
 QUERY = """query($u: String!) {
-  matchedUser(username: $u) { submitStatsGlobal { acSubmissionNum { difficulty count } } }
-  userContestRanking(username: $u) { rating topPercentage badge { name } }
+  matchedUser(username: $u) { contestBadge { name } submitStatsGlobal { acSubmissionNum { difficulty count } } }
+  userContestRanking(username: $u) { rating topPercentage }
 }"""
 
 
@@ -46,7 +46,7 @@ def leetcode(user):
     counts = {row["difficulty"]: row["count"] for row in data["matchedUser"]["submitStatsGlobal"]["acSubmissionNum"]}
     contest = data["userContestRanking"]
     return {"solved": counts["All"], "rating": round(contest["rating"]), "top": contest["topPercentage"],
-            "badge": (contest["badge"] or {}).get("name")}
+            "badge": (data["matchedUser"]["contestBadge"] or {}).get("name")}
 
 
 def attempt(job, *args):
@@ -63,7 +63,7 @@ def long_date(day):
 
 def refresh_readme(text, day, nifty, sp500, profile):
     if profile:
-        badge = f'{profile["badge"]}, ' if profile["badge"] else ""
+        badge = f'{profile["badge"]} badge earned, ' if profile["badge"] else ""
         line = (f'{badge}contest rating {profile["rating"]:,} (top {profile["top"]:g}%), '
                 f'{profile["solved"]:,} problems solved')
         text = re.sub(r"(\[LeetCode\]\([^)]*\):\*\* ).*", lambda match: match[1] + line, text, count=1)
