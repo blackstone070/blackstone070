@@ -38,4 +38,4 @@ ECE, NIT Patna · Previously research at VNIT · Nagpur, India
 
 [LinkedIn](https://www.linkedin.com/in/devesh-joshi-41b52b28a/) · [X](https://x.com/Blackrock070)
 
-<!-- daily --><sub>Latest market closes as of 1 January 2027: Nifty 50 25,275.50 (-0.14%), S&P 500 7,265.61 (-0.90%). Nifty 20-day volatility: 9.3%. Updated automatically, [history](data/daily.csv).</sub><!-- /daily -->
+<!-- daily --><sub>Latest market closes as of 1 January 2027: Nifty 50 25,275.50 (-0.14%), S&P 500 7,265.61 (-0.90%). Nifty 20-day volatility: 9.3%. Updated automatically, <a href="https://github.com/blackstone070/blackstone070/blob/main/data/daily.csv">history</a>.</sub><!-- /daily -->
