@@ -29,11 +29,13 @@ ECE, NIT Patna · Previously research at VNIT · Nagpur, India
 
 ## Coding profiles
 
-- **[LeetCode](https://leetcode.com/u/blackrock07/):** Knight, contest rating 1,784 (top 9.21%), 608 problems solved
+- **[LeetCode](https://leetcode.com/u/blackrock07/):** contest rating 1,784 (top 9.21%), 609 problems solved
 - **[Codeforces](https://codeforces.com/profile/deveshj070):** deveshj070
 
-<sub>LeetCode figures as of December 2026.</sub>
+<sub>LeetCode figures as of 1 January 2027.</sub>
 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/devesh-joshi-41b52b28a/) · [X](https://x.com/Blackrock070)
+
+<!-- daily --><sub>Latest market closes as of 1 January 2027: Nifty 50 25,275.50 (-0.14%), S&P 500 7,265.61 (-0.90%). Nifty 20-day volatility: 9.3%. Updated automatically, [history](data/daily.csv).</sub><!-- /daily -->
