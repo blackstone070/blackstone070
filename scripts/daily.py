@@ -74,7 +74,8 @@ def refresh_readme(text, day, nifty, sp500, profile):
     if parts:
         volatility = f" Nifty 20-day volatility: {nifty[2]}%." if nifty else ""
         line = (f"<!-- daily --><sub>Latest market closes as of {long_date(day)}: {', '.join(parts)}.{volatility} "
-                "Updated automatically, [history](data/daily.csv).</sub><!-- /daily -->")
+                'Updated automatically, <a href="https://github.com/blackstone070/blackstone070/blob/main/data/daily.csv">'
+                "history</a>.</sub><!-- /daily -->")
         block = re.compile(r"<!-- daily -->.*?<!-- /daily -->", re.S)
         text = block.sub(lambda _: line, text) if block.search(text) else text.rstrip("\n") + "\n\n" + line + "\n"
     return text
