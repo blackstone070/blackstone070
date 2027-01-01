@@ -29,7 +29,7 @@ ECE, NIT Patna · Previously research at VNIT · Nagpur, India
 
 ## Coding profiles
 
-- **[LeetCode](https://leetcode.com/u/blackrock07/):** contest rating 1,784 (top 9.21%), 609 problems solved
+- **[LeetCode](https://leetcode.com/u/blackrock07/):** Knight badge earned, contest rating 1,784 (top 9.21%), 609 problems solved
 - **[Codeforces](https://codeforces.com/profile/deveshj070):** deveshj070
 
 <sub>LeetCode figures as of 1 January 2027.</sub>
