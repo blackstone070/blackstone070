@@ -18,7 +18,7 @@ ECE, NIT Patna · Previously research at VNIT · Nagpur, India
 | **[QuantOpenEnv](https://github.com/blackstone070/QuantOpenEnv)** | Tests trading agents on any Yahoo Finance stock, US or Indian, with the name and dates hidden, and traces every decision. Compares a PPO neural network with simple rules, and AI agents can connect through MCP. [Live demo](https://quantopenenv.onrender.com) | Python, PyTorch, LangGraph, FastAPI, React |
 | **[BSM_OPTION_PRICING_MODEL](https://github.com/blackstone070/BSM_OPTION_PRICING_MODEL)** | Black-Scholes pricer with Greeks, an implied volatility solver and a volatility surface on live option chains. | Python, SciPy, Streamlit |
 | **[vehicle-traffic-analytics](https://github.com/blackstone070/vehicle-traffic-analytics)** | Counts vehicles from a fixed road camera, measures their speed and shows the road from above. Within 0.5 km/h of a published reference on average, on one test clip. [Live demo](https://vehicle-traffic-analytics.onrender.com) | Python, YOLOX, ONNX Runtime, FastAPI |
-| **[ecommerce-operations-analytics-pipeline](https://github.com/blackstone070/ecommerce-operations-analytics-pipeline)** | Funnel and retention analysis on 100k+ orders from the Olist dataset. | SQL, PostgreSQL, Power BI |
+| **[ecommerce-operations-analytics-pipeline](https://github.com/blackstone070/ecommerce-operations-analytics-pipeline)** | Sales, delivery and retention analysis of about 99,000 Olist orders in SQL, rerun and checked on every change. [Live dashboard](https://blackstone070.github.io/ecommerce-operations-analytics-pipeline/) | SQL, PostgreSQL, Python, Power BI |
 
 ## Toolkit
 
